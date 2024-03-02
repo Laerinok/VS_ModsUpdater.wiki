@@ -12,8 +12,48 @@ This program checks the "mods" folder and updates the mods if necessary. Once fi
 Before quitting the program, you can choose to generate a pdf file listing ALL your mods in the 'Mods' folder.
 
 ### **Installation / Update:**
-#### Installation:
+<p>Installation:</p>
 - Save the VS_ModsUpdater.v.X.X.X.zip file to the location of your choice and extract the archive. The archive should contain these files: (see photo).
-#### Update:
+<p>Update:</p>
 - To update, simply replace the old files with the new ones contained in the new version of the zip file.
 - In most cases, all you need to do is replace the VS_ModsUpdater.exe file.
+
+### **What the script does in detail**
+- Checks for the presence of a new version of ModsUpdater.
+- Detection of the system language to load the correct language file (if present in the 'lang' folder).
+- Create configuration file.
+- Create temporary 'temp' folder.
+- List mods present in 'Mods' folder.
+- Compare the version of installed mods with the latest online version and download the latest version if necessary.
+- Creation of a log file ('logs' folder) to keep track of updated files.
+- Creation of a log file in the event of a crash.
+- Creation of a pdf file (optional).
+- Delete old mods file
+- Delete temporary 'temp' folder
+
+### **Basic usage**
+- Launch VS_ModsUpdater.exe
+- On first run, the program creates a config.ini file and asks you whether you wish to continue or interrupt the program.
+- If you continue, the program will continue with the default settings: location of the 'Mods' folder by default and the language of your operating system (if detected and present in the 'lang' folder) or English.
+
+### **Advanced Operation (via config.ini)**
+<p>The config.ini file lets you :</p>
+- Change the path to the mods folder
+- Select a specific language
+- Specify the maximum game version for which you wish to update mods
+- Exclude mods from the update process
+
+### **Additional information**
+- You can use arguments to launch the program. cf the readme.txt file or add the -h argument when launching via the console or the shortcut (VS_ModsUpdater.exe -h)
+- If you want additional features, such as profile management, take a look at the Early Mod Toolkit (NET4 / NET7) or Vintage Launcher mods.
+
+### **Supported languages**
+- english
+- french
+- russian by Vsatan
+- brazilian by Yskar
+- spanish by Sir-Ryu
+- german (DeepL)
+- italian (DeepL)
+- ukrainian (DeepL)
+
