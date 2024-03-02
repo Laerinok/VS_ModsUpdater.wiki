@@ -1,4 +1,4 @@
-# Welcome to the Vintage Story ModsUpdater wiki!
+# <p align="center">Welcome to the Vintage Story ModsUpdater wiki!</p>
 ## <p align="center">Easily update your favorite mods</p>
 
 #### **Description :**
