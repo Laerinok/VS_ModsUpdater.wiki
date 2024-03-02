@@ -1,5 +1,5 @@
 # Welcome to the Vintage Story ModsUpdater wiki!
-### <p align="center">Easily update your favorite mods</p>
+## <p align="center">Easily update your favorite mods</p>
 
 #### **Description :**
 This a third-party program. It means it is NOT a mod. You do not have to put it in the mods folder.
