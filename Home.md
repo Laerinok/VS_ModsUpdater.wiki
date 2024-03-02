@@ -37,39 +37,39 @@ Before quitting the program, you can choose to generate a pdf file listing ALL y
 - If you continue, the program will continue with the default settings: location of the 'Mods' folder by default and the language of your operating system (if detected and present in the 'lang' folder) or English.
 
 ### **Advanced Operation (via config.ini)**
-<p>The config.ini file lets you :</p>
+The config.ini file lets you :
 - Change the path to the mods folder
 - Select a specific language
 - Specify the maximum game version for which you wish to update mods
 - Exclude mods from the update process
+``` 
+[DEFAULT]
+# modsupdater v1.3.4
 
-    [DEFAULT]
-    # modsupdater v1.3.4
+[ModPath]
+path = C:\Users\UserName\AppData\Roaming\VintagestoryData\Mods
 
-    [ModPath]
-    path = C:\Users\UserName\AppData\Roaming\VintagestoryData\Mods
+[Language]
+# To change the default language, uncomment the line below and set the desired language ('lang' folder).
+# language = fr_FR
 
-    [Language]
-    # To change the default language, uncomment the line below and set the desired language ('lang' folder).
-    # language = fr_FR
+[Game_Version_max]
+# Select the maximum game version for which mods can update themselves (ex: 100.0.0, 1.19, 1.19.4). default: 100.0.0 (to have all versions)
+version = 1.19.4
 
-    [Game_Version_max]
-    # Select the maximum game version for which mods can update themselves (ex: 100.0.0, 1.19, 1.19.4). default: 100.0.0 (to have all versions)
-    version = 1.19.4
-
-    [Mod_Exclusion]
-    # To exclude a mod from the update, add the name (with extension) of the mod's zip file after = (ONE per line)
-    mod1 = modname.zip
-    mod2 = 
-    mod3 = 
-    mod4 = 
-    mod5 = 
-    mod6 = 
-    mod7 = 
-    mod8 = 
-    mod9 = 
-    mod10 = 
-
+[Mod_Exclusion]
+# To exclude a mod from the update, add the name (with extension) of the mod's zip file after = (ONE per line)
+mod1 = modname.zip
+mod2 = 
+mod3 = 
+mod4 = 
+mod5 = 
+mod6 = 
+mod7 = 
+mod8 = 
+mod9 = 
+mod10 =
+```
 
 ### **Additional information**
 - You can use arguments to launch the program. cf the readme.txt file or add the -h argument when launching via the console or the shortcut (VS_ModsUpdater.exe -h)
