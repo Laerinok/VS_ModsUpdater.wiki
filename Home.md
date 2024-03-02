@@ -45,18 +45,30 @@ The config.ini file lets you :
 ``` 
 [DEFAULT]
 # modsupdater v1.3.4
+``` 
+This for my information only
 
+``` 
 [ModPath]
 path = C:\Users\UserName\AppData\Roaming\VintagestoryData\Mods
+``` 
+Here you can change the path of your mods folder
 
+``` 
 [Language]
 # To change the default language, uncomment the line below and set the desired language ('lang' folder).
 # language = fr_FR
+``` 
+By uncommenting this you can choose your language among those present in the lang folder.
 
+``` 
 [Game_Version_max]
 # Select the maximum game version for which mods can update themselves (ex: 100.0.0, 1.19, 1.19.4). default: 100.0.0 (to have all versions)
 version = 1.19.4
+``` 
+You can set here the maximal version you want to update your mods. Useful if you don't want update mods to the latest version of the game (mainly when RC are put online)
 
+``` 
 [Mod_Exclusion]
 # To exclude a mod from the update, add the name (with extension) of the mod's zip file after = (ONE per line)
 mod1 = modname.zip
@@ -70,6 +82,7 @@ mod8 =
 mod9 = 
 mod10 =
 ```
+The mod_exclusion section allows you to exlude an update for a mod. Usefull if a mod is the cause of a crash or if you don't want it updates.
 
 ### **Additional information**
 - You can use arguments to launch the program. cf the readme.txt file or add the -h argument when launching via the console or the shortcut (VS_ModsUpdater.exe -h)
