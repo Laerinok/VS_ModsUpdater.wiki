@@ -9,8 +9,8 @@ All you have do to is :
 - wait while checking/updating
 - play once finished.  
 
-This program checks the "mods" folder and updates the mods if necessary. Once finished, if there has been an update, it creates an updates_YYYYMMDD_HHMMSS.txt file in the "logs" folder.
-Before quitting the program, you can choose to generate a pdf file listing ALL your mods in the 'Mods' folder.
+<p>This program checks the "mods" folder and updates the mods if necessary. Once finished, if there has been an update, it creates an updates_YYYYMMDD_HHMMSS.txt file in the "logs" folder.</p>
+<p>Before quitting the program, you can choose to generate a pdf file listing ALL your mods in the 'Mods' folder.</p>
 
 ### **Installation / Update:**
 <p>Installation:</p>
