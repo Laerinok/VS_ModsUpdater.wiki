@@ -39,15 +39,20 @@ All you have do to is :
 
 ### **Advanced Operation (via config.ini)**
 The config.ini file lets you :
+- Force update for every mods, even if they are already up-to-date.
 - Change the path to the mods folder
 - Select a specific language
 - Specify the maximum game version for which you wish to update mods
 - Exclude mods from the update process
 ``` 
-[DEFAULT]
-# modsupdater v1.3.4
+[ModsUpdater]
+# info about the creation of the config.ini file
+ver = 1.3.5
+system = Windows
+# enable or disable force_update for every mods. if enabled, it will download the last version for all mods, even if the version is already the latest. (true/false default=false)
+force_update = false
 ``` 
-This for my information only
+'ver' and 'system' are for my information. 'force_update' allows you to force the script to download mod even if it's already up-to-date. Use in case of file mod corruption suspected.
 
 ``` 
 [ModPath]
