@@ -89,6 +89,25 @@ The mod_exclusion section allows you to exlude an update for a mod. Usefull if a
 - You can use arguments to launch the program. cf the readme.txt file or add the -h argument when launching via the console or the shortcut (VS_ModsUpdater.exe -h)
 - If you want additional features, such as profile management, take a look at the Early Mod Toolkit (NET4 / NET7) or Vintage Launcher mods.
 
+### **For Servers**
+You can run the script with the following arguments:
+
+For Linux : VS_ModsUpdater [-h] [--modspath MODSPATH] [--language LANGUAGE] [--nopause {false,true}] [--exclusion EXCLUSION [EXCLUSION ...]] [--forceupdate {false,true}] [--makepdf {false,true}]
+For Python : VS_ModsUpdater.py [-h] [--modspath MODSPATH] [--language LANGUAGE] [--nopause {false,true}] [--exclusion EXCLUSION [EXCLUSION ...]] [--forceupdate {false,true}] [--makepdf {false,true}]
+
+Options :
+
+- -h, --help show this help message and exit
+- --modspath MODSPATH Enter the mods directory (in quotes). Quotes are needed only if there is some space in the path-name.
+- --language LANGUAGE Set the language file (as it is named in the lang directory, without extension) (default=en_US)
+- --nopause {false,true} Disable the pause at the end of the script. You NEED to set it to true if not the script prompts and wait your intervention. (default=false)
+- --exclusion EXCLUSION [EXCLUSION ...] Write filenames of mods with extension (in quotes) you want to exclude (each mod separated by space). It's not really useful as you can set it later in the config.ini file.
+- --forceupdate {false,true} (default: false) Force ModsUpdater to download the latest versions for ALL the mods, even if they are up to date. (default=false)
+- --makepdf {false,true} (default: false) Create,at the end of the Update, a PDF file of all mods in the mods folder (default=false).
+
+Exemple of use :
+VS_ModsUpdater --language en_US --modspath "/home/VintagestoryData/mods" --nopause true
+
 ### **Supported languages**
 - english
 - french
@@ -98,4 +117,3 @@ The mod_exclusion section allows you to exlude an update for a mod. Usefull if a
 - german (DeepL)
 - italian (DeepL)
 - ukrainian (DeepL)
-
