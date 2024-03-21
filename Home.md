@@ -85,10 +85,6 @@ mod10 =
 ```
 The mod_exclusion section allows you to exlude an update for a mod. Usefull if a mod is the cause of a crash or if you don't want it updates.
 
-### **Additional information**
-- You can use arguments to launch the program. cf the readme.txt file or add the -h argument when launching via the console or the shortcut (VS_ModsUpdater.exe -h)
-- If you want additional features, such as profile management, take a look at the Early Mod Toolkit (NET4 / NET7) or Vintage Launcher mods.
-
 ### **For Servers**
 You can run the script with the following arguments:
 
@@ -107,6 +103,10 @@ Options :
 
 Exemple of use :
 VS_ModsUpdater --language en_US --modspath "/home/VintagestoryData/mods" --nopause true
+
+### **Additional information**
+- You can use arguments to launch the program. cf the readme.txt file or add the -h argument when launching via the console or the shortcut (VS_ModsUpdater.exe -h)
+- If you want additional features, such as profile management, take a look at the Early Mod Toolkit (NET4 / NET7) or Vintage Launcher mods.
 
 ### **Supported languages**
 - english
