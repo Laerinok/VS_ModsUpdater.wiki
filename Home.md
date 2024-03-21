@@ -62,10 +62,10 @@ Here you can change the path of your mods folder
 
 ``` 
 [Language]
-# To change the default language, uncomment the line below and set the desired language ('lang' folder).
-# language = fr_FR
+# To change the default language, set the desired language among those present in the lang folder.
+language = fr_FR
 ``` 
-By uncommenting this you can choose your language among those present in the lang folder.
+To choose another language than the one selected at the first run.
 
 ``` 
 [Game_Version_max]
