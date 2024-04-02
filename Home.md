@@ -40,6 +40,7 @@ All you have do to is :
 ### **Advanced Operation (via config.ini)**
 The config.ini file lets you :
 - Force update for every mods, even if they are already up-to-date.
+- Disable the update for mods in development
 - Change the path to the mods folder
 - Select a specific language
 - Specify the maximum game version for which you wish to update mods
