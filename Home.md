@@ -54,9 +54,9 @@ force_update = false
 # allow to disable or enable update of mod in dev or prerelease (true/false default=false).
 disable_mod_dev = false
 ``` 
-'ver' and 'system' are for my information. 
-'force_update' allows you to force the script to download mod even if it's already up-to-date. Use in case of file mod corruption suspected.
-'disable_mod_dev' allows you to disable the update of mods in development. defaut : all mods are updated.
+'ver' and 'system' are for my information.  
+'force_update' allows you to force the script to download mod even if it's already up-to-date. Use in case of file mod corruption suspected.  
+'disable_mod_dev' allows you to disable the update of mods in development. defaut : all mods are updated.  
 
 ``` 
 [ModPath]
